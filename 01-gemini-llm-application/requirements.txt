@@ -1,0 +1,3 @@
+streamlit  #(frontend)
+google-generativeai   #(able to access entire gemoni pro API itself)
+python-dotenv   #(load the env variables)
